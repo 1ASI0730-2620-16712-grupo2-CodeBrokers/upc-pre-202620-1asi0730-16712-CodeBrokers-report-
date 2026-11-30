@@ -18,5 +18,7 @@ La captura siguiente muestra los analíticos de la rama por defecto en los últi
 
 Figure: Insights del repositorio del informe — contribuciones por integrante durante el AV2
 
+**TB2.** Para el TB2 se documentó el Sprint 4 en el informe (sección 5.2.4): Sprint Planning, Leadership-and-Collaboration Matrix y Sprint Backlog; evidencias de desarrollo, ejecución, documentación de servicios y despliegue; y los Team Collaboration Insights con el Sprint Review y la Sprint Retrospective 4. Se actualizaron también el Registro de Versiones (v1.4.0), el Student Outcome, las conclusiones y el anexo de Videos de Exposiciones, con el mismo flujo de ramas `docs/` y Pull Requests revisados por un par.
+
 \newpage
 

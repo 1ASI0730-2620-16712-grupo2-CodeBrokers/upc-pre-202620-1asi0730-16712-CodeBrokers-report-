@@ -99,6 +99,8 @@ v1.3.0 & 2026-11-09 & Benigno Montero, Harold Fauskorp & Cierre del Sprint 3 par
 \hline
 v1.3.1 & 2026-11-13 & Benigno Montero, Harold Fauskorp & Correcciones del AV2: herramientas, revisión de Pull Requests y convenciones en 5.1; pruebas de los Web Services con Scalar (5.2.3.6); unificación de las entrevistas de validación (5.3.1 y 5.3.2) y evaluación según heurísticas (5.3.3); videos About-the-Product (5.4) y About-the-Team (6.2); enlaces del video de navegación del Sprint 3 y de la exposición AV2; precisión del alcance retirado del Sprint 3. \\
 \hline
+v1.4.0 & 2026-11-30 & Benigno Montero, Harold Fauskorp & Cierre del Sprint 4 para el TB2: sección 5.2.4 completa (Sprint Planning, LACX, Sprint Backlog, evidencias de desarrollo, ejecución, documentación de servicios y despliegue, y Team Collaboration Insights, Sprint Review y Sprint Retrospective 4); actualización del Student Outcome, de los Collaboration Insights y de las conclusiones; anexo de Videos de Exposiciones con la entrega TB2. \\
+\hline
 \end{longtable}
 \endgroup
 

@@ -35,6 +35,9 @@ Lideré el desarrollo del panel familiar y la visualización centralizada de med
 \newline\newline
 \textbf{Osorio Ramírez, Eduardo Jesús (Iron819) — AV2:}
 Lideré el bounded context Notification de los Web Services: seleccioné y configuré Resend como proveedor externo de correo e implementé el adaptador y el envío del correo al familiar cuando se genera una alerta (TS-08). También lideré la integración del resumen y del cambio de estado de alertas en la Web Application (US-11).
+\newline\newline
+\textbf{Osorio Ramírez, Eduardo Jesús (Iron819) — TB2:}
+Lideré el bounded context Notification en el Sprint 4: los reintentos del correo con registro de cada intento (T-48) y la vista y el contador de notificaciones de la Web Application (T-51). También lideré el release TB2, integrando develop en main en ambos repositorios (T-54).
 &
 \textbf{AV1:}
 El equipo CodeBrokers consolidó un ambiente de trabajo inclusivo y colaborativo en el que el liderazgo se distribuyó de forma equitativa según las fortalezas técnicas y analíticas de cada integrante.
@@ -51,6 +54,9 @@ Contribuí a la inicialización del repositorio y la configuración base de la a
 \newline\newline
 \textbf{Said Conde, Yazid (BL4Z3K4D) — AV2:}
 Lideré el bounded context Alerting: el agregado Alert, la consulta paginada de alertas y la generación automática e idempotente de alertas a partir de los registros de salud (US-14), además del endpoint de observación de US-12.
+\newline\newline
+\textbf{Said Conde, Yazid (BL4Z3K4D) — TB2:}
+Lideré el aspecto de alertas y documentación: la generación automática de alertas al guardar un registro y la severidad definida en el servidor (T-44), la observación con el usuario autenticado (US-12) y la documentación OpenAPI con Scalar (T-25).
 &
 \textbf{AV1 (continuación):}
 Cada miembro asumió la conducción de al menos un aspecto del proyecto —repositorio, arquitectura, backlog, diseño de interfaz, despliegue y documentación— y revisó los Pull Requests de sus compañeros, de modo que ninguna decisión relevante quedó concentrada en una sola persona.
@@ -67,6 +73,9 @@ Lideré la implementación de la búsqueda y selección de pacientes asignados y
 \newline\newline
 \textbf{Tello Quispe, Luis German (luistello1739-web) — AV2:}
 Lideré el cambio de estado de alertas con historial y control de concurrencia (US-18) y la asociación entre paciente y proveedor de salud (US-19), y llevé el estado de las alertas al panel familiar de la Web Application (T-17).
+\newline\newline
+\textbf{Tello Quispe, Luis German (luistello1739-web) — TB2:}
+Lideré el aspecto de pacientes y proveedores: el catálogo de clínicas y proveedores, la validación simulada de licencias (T-38) y los endpoints de adultos mayores con validación del perfil (T-28).
 &
 \textbf{AV1 (continuación):}
 El despliegue exitoso de la Landing Page al cierre del Sprint 1 evidencia la capacidad conjunta del equipo para dirigir y culminar un incremento de software.
@@ -83,6 +92,9 @@ Lideré las actividades de internacionalización y accesibilidad de TS-05. Contr
 \newline\newline
 \textbf{Rodriguez Gonzales, Leonel German (leokiss15) — AV2:}
 Lideré el despliegue de los Web Services: Dockerfile, workflows de integración y despliegue continuo con GitHub Actions y Docker Hub, App Service y base de datos PostgreSQL en Azure (TS-07).
+\newline\newline
+\textbf{Rodriguez Gonzales, Leonel German (leokiss15) — TB2:}
+Se retiró del curso y no participó en el Sprint 4; la infraestructura de despliegue que configuró en el Sprint 3 (Azure, Docker Hub y GitHub Actions) se mantuvo como base del release.
 &
 \textbf{TB1:}
 Distribuimos el liderazgo entre las funcionalidades profesionales, familiares y transversales del frontend. Complementamos nuestros aportes para construir la primera versión de la aplicación web.
@@ -102,6 +114,9 @@ Lideré las funcionalidades de visualización de revisiones profesionales e hist
 \newline\newline
 \textbf{Salon Puerta, Merly (MerlySalonP) — AV2:}
 Lideré el bounded context Preventive Monitoring: el agregado HealthRecord, el catálogo de tipos de registro, las reglas de monitoreo, la validación por tipo y los endpoints del historial de salud (US-16).
+\newline\newline
+\textbf{Salon Puerta, Merly (MerlySalonP) — TB2:}
+Lideré el aspecto de mediciones y reglas: los nuevos tipos de registro y las últimas mediciones (T-45), el formulario de mediciones y la vista de reglas (T-46) y el registro transaccional del familiar cuidador (T-40).
 &
 \textbf{TB1 (continuación):}
 Relacionamos el objetivo del Sprint 2 con nuestras responsabilidades individuales y las evidencias de implementación, manteniendo una visión compartida del incremento.
@@ -121,12 +136,18 @@ Lideré la integración de la capa compartida, el resumen de alertas y el detall
 \newline\newline
 \textbf{Benigno Montero, Harold Fauskorp (Harold-11) — AV2:}
 Lideré la base de los Web Services (TS-03): la estructura por bounded contexts, la persistencia con Entity Framework Core y PostgreSQL, el manejo de errores y la internacionalización. Participé en la decisión de ajustar el alcance del sprint para asegurar el flujo de alertas y lideré la evaluación heurística de la Landing Page y la Web Application (5.3.3).
+\newline\newline
+\textbf{Benigno Montero, Harold Fauskorp (Harold-11) — TB2:}
+Lideré el aspecto de seguridad e identidad: la emisión y validación de JWT con autorización por rol (US-25), el registro de proveedores y familiares (T-36), el límite de intentos de inicio de sesión (T-37) y el alcance de pacientes por usuario (T-42). Además reestructuré Shared, Migrations y Resources (T-31).
 &
 \textbf{TB1 (continuación):}
 Consolidamos el incremento mediante Pull Requests, un release y evidencias de despliegue. Presentamos un resultado común a partir de nuestras contribuciones.
 \newline\newline
 \textbf{AV2 (continuación):}
 El despliegue de los Web Services en Azure y su consumo desde la Web Application muestran que el equipo condujo en conjunto la primera versión del backend.
+\newline\newline
+\textbf{TB2 (continuación):}
+En el Sprint 4 el liderazgo se distribuyó por aspecto y el release TB2 integró en main los aportes de cada uno, con el flujo de registro, alertas y avisos desplegado.
 \\
 \hline
 
@@ -140,6 +161,9 @@ Desarrollé las funcionalidades familiares asignadas en el Sprint Backlog 2. Coo
 \newline\newline
 \textbf{Osorio Ramírez, Eduardo Jesús (Iron819) — AV2:}
 Coordiné con Yazid y Luis la dependencia entre la creación de alertas, su cambio de estado y el envío del correo, y revisé e integré Pull Requests de mis compañeros en ambos repositorios, incluida la consolidación del incremento en main.
+\newline\newline
+\textbf{Osorio Ramírez, Eduardo Jesús (Iron819) — TB2:}
+Construí en la Web Application las vistas de registro del médico, de estado de pacientes y de notificaciones (T-39, T-43, T-51) y las integré con los endpoints de mis compañeros. Coordiné con Harold los avisos por correo y dentro de la aplicación.
 &
 \textbf{AV1:}
 Durante el AV1 el equipo trabajó de manera colaborativa, con comunicación constante y retroalimentación continua mediante WhatsApp, Discord, GitHub y Jira.
@@ -156,6 +180,9 @@ Colaboré en la preparación del entorno inicial de la aplicación. Facilité un
 \newline\newline
 \textbf{Said Conde, Yazid (BL4Z3K4D) — AV2:}
 Acordé con Merly el contrato de evaluación de los registros de salud mediante una fachada entre bounded contexts, de modo que ambos avanzáramos en paralelo, y documenté en el repositorio el avance y las tareas pendientes de mi historia.
+\newline\newline
+\textbf{Said Conde, Yazid (BL4Z3K4D) — TB2:}
+Incorporé las pruebas unitarias del backend y su ejecución en el pipeline (T-52), acción acordada en la retrospectiva del Sprint 3, y alineé el bounded context Alerting con la estructura base (T-34).
 &
 \textbf{AV1 (continuación):}
 Se establecieron objetivos y plazos claros para el diseño, la arquitectura, la documentación y la investigación, asignando responsabilidades según las habilidades de cada integrante y registrándolas como actividades trazables en el tablero del proyecto.
@@ -172,6 +199,9 @@ Organicé mi aporte a las funcionalidades de pacientes y preferencias según la 
 \newline\newline
 \textbf{Tello Quispe, Luis German (luistello1739-web) — AV2:}
 Atendí las observaciones de revisión de mis Pull Requests (localización de mensajes, claves foráneas y migraciones) y sincronicé mis ramas con develop para integrar mi trabajo sin afectar el de mis compañeros.
+\newline\newline
+\textbf{Tello Quispe, Luis German (luistello1739-web) — TB2:}
+Reemplacé en la Web Application el servicio simulado de pacientes por la API, sin identificadores fijos (T-29), y alineé Elder Care con las convenciones DDD (T-32).
 &
 \textbf{AV1 (continuación):}
 Los 17 Story Points comprometidos en el Sprint 1 fueron entregados en su totalidad y los seis integrantes registraron contribuciones en ambos repositorios, lo que confirma que la planificación acordada se tradujo en objetivos efectivamente cumplidos.
@@ -188,6 +218,9 @@ Colaboré en la revisión transversal de idiomas y accesibilidad de las vistas d
 \newline\newline
 \textbf{Rodriguez Gonzales, Leonel German (leokiss15) — AV2:}
 Documenté en el README el proceso de despliegue continuo y su verificación, y mantuve el entorno de Azure disponible para que el equipo comprobara cada integración en la nube.
+\newline\newline
+\textbf{Rodriguez Gonzales, Leonel German (leokiss15) — TB2:}
+Se retiró del curso y no participó en el Sprint 4.
 &
 \textbf{TB1:}
 Organizamos el trabajo del Sprint 2 mediante Jira, ramas de característica y Pull Requests. Documentamos el cierre de once elementos del backlog, equivalentes a 37 Story Points.
@@ -207,6 +240,9 @@ Desarrollé las funcionalidades de revisiones previas e historial de salud confo
 \newline\newline
 \textbf{Salon Puerta, Merly (MerlySalonP) — AV2:}
 Coordiné con Yazid el modelo de reglas de monitoreo y la evaluación de riesgo que utiliza la generación de alertas, y trabajé la integración del historial del paciente en la Web Application.
+\newline\newline
+\textbf{Salon Puerta, Merly (MerlySalonP) — TB2:}
+Construí la vista de registro del familiar cuidador (T-41) y alineé Preventive Monitoring con la estructura base (T-35).
 &
 \textbf{TB1 (continuación):}
 Integramos nuestras contribuciones en una versión común del frontend, acompañada de evidencias de desarrollo, ejecución y despliegue. Relacionamos nuestras responsabilidades individuales con el objetivo del sprint.
@@ -226,12 +262,18 @@ Coordiné la integración de ramas y la consolidación del incremento en main. P
 \newline\newline
 \textbf{Benigno Montero, Harold Fauskorp (Harold-11) — AV2:}
 Organicé el Sprint Planning 3 y las reuniones de seguimiento, establecí las reglas de integración del equipo (migraciones, archivos compartidos y revisión por otro integrante) y documenté el cierre del sprint en el informe. Además, consolidé los testimonios del equipo en el video About-the-Team y publiqué los videos del AV2 en Microsoft Stream y YouTube.
+\newline\newline
+\textbf{Benigno Montero, Harold Fauskorp (Harold-11) — TB2:}
+Organicé el Sprint Planning 4 y las reuniones de seguimiento, integré las tareas en develop al estar revisadas y coordiné el release TB2 con el equipo. Documenté el sprint en el informe y preparé el keynote y los guiones de la exposición del TB2.
 &
 \textbf{TB1 (continuación):}
 Identificamos como mejora actualizar Jira durante la ejecución de las actividades y no únicamente al cierre, para representar el avance progresivo y detectar dificultades oportunamente.
 \newline\newline
 \textbf{AV2 (continuación):}
 Como mejora, integraremos cada tarea en cuanto esté revisada y re-estimaremos las historias subestimadas antes del Sprint Planning 4.
+\newline\newline
+\textbf{TB2 (continuación):}
+Aplicamos las mejoras del Sprint 3: integramos las tareas en develop al estar revisadas y ejecutamos las pruebas en el pipeline. Como mejora, ampliaremos las pruebas automatizadas a los endpoints y a la Web Application.
 \\
 \hline
 
@@ -240,4 +282,4 @@ Como mejora, integraremos cada tarea en cuanto esté revisada y re-estimaremos l
 
 Table: Evaluación de desempeño y trabajo en equipo — ABET EAC Student Outcome 5
 
-\newpage
+\newpage

@@ -37,7 +37,7 @@ TB1 & Exposición TB1 - VitaLink - CodeBrokers & \href{https://upcedupe-my.share
 \hline
 AV2 & Exposición AV2 - VitaLink - CodeBrokers & \href{https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321086_upc_edu_pe/IQCnxpVTqXN-S7s3Am818yHTAczwzrIi0XMM94kY98hr0_Y?e=x1DpeC}{Ver exposición AV2} \\
 \hline
-TB2 & Exposición TB2 - VitaLink - CodeBrokers & \textit{Pendiente de publicación} \\
+TB2 & Exposición TB2 - VitaLink - CodeBrokers & \href{https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321086_upc_edu_pe/IQD0n6ilIW18T7u5pyw11f2AAV8CSwlh-OB5PlQAVgoJDB8?e=ENWR0c}{Ver exposición TB2} \\
 \end{longtable}
 \endgroup
 
@@ -79,6 +79,16 @@ Repositorio del informe & \href{https://github.com/1ASI0730-2620-16712-grupo2-Co
 Repositorio de la Landing Page & \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-Landing_Page}{upc-pre-202620-1asi0730-16712-CodeBrokers-Landing\_Page} \\
 \hline
 Landing Page desplegada & \href{https://1asi0730-2620-16712-grupo2-codebrokers.github.io/upc-pre-202620-1asi0730-16712-CodeBrokers-Landing_Page/}{1asi0730-2620-16712-grupo2-codebrokers.github.io} \\
+\hline
+Repositorio de Web Services & \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-web-services}{upc-pre-202620-1asi0730-16712-CodeBrokers-web-services} \\
+\hline
+Repositorio de la Frontend Web Application & \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-frontend-application}{upc-pre-202620-1asi0730-16712-CodeBrokers-frontend-application} \\
+\hline
+Web Application desplegada & \href{https://vitalink-opal.vercel.app}{vitalink-opal.vercel.app} \\
+\hline
+API desplegada (base) & \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/api/v1} \\
+\hline
+Especificación OpenAPI y Scalar (desplegadas) & \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/openapi/v1.json} y \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/scalar} \\
 \hline
 Product Backlog y Sprint Backlog & \href{https://codebrokers.atlassian.net/jira/software/projects/VTL/boards/1/backlog}{Jira - Proyecto VTL (CodeBrokers)} \\
 \end{longtable}

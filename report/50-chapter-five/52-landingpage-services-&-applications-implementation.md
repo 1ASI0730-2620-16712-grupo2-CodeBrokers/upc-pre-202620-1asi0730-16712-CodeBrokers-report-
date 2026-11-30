@@ -1867,36 +1867,802 @@ Acciones para el Sprint 4 & (1) Re-estimar las historias retiradas antes del Spr
 Table: Resumen de la Sprint Retrospective 3
 
 
-<!-- Sprint 4: se completa para el TB2
 ### 5.2.4. Sprint 4
 
 #### 5.2.4.1. Sprint Planning 4
 
+El Sprint 4 es el último del proyecto y tiene como propósito completar los RESTful Web Services y la Web Application de VitaLink: acceso seguro por rol, registro de proveedores de salud y familiares cuidadores, gestión de pacientes con la API, alertas automáticas, notificaciones a quienes cuidan del adulto mayor, documentación de los servicios y pruebas automatizadas. Se desarrolla del 25 al 29 de noviembre de 2026 y su incremento se integró en la rama `main` de ambos repositorios el 29 de noviembre, para la entrega TB2.
 
+\begingroup
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.28\textwidth}|p{0.65\textwidth}|}
+\hline
+\textbf{Campo} & \textbf{Detalle} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Campo} & \textbf{Detalle} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+\textbf{Sprint \#} & Sprint 4 \\
+\hline
+\textbf{Date} & 2026-11-25 \\
+\hline
+\textbf{Time} & 21:00 -- 21:45 (GMT-5) \\
+\hline
+\textbf{Location} & Reunión remota vía Microsoft Teams, organizada por Harold Benigno \\
+\hline
+\textbf{Prepared By} & Benigno Montero, Harold Fauskorp \\
+\hline
+\textbf{Attendees (to planning meeting)} & Benigno Montero, Harold Fauskorp; Osorio Ramírez, Eduardo Jesús; Tello Quispe, Luis German; Salon Puerta, Merly; Said Conde, Yazid. No asistió: Rodriguez Gonzales, Leonel German (retirado del curso). \\
+\hline
+\textbf{Sprint 3 Review Summary} & Se completaron 42 de los 53 Story Points (79 \%). Se desplegó la primera versión de los Web Services y el flujo de alertas quedó integrado en la Web Application. US-25, US-20, US-12 y TS-06 pasaron al Sprint 4. \\
+\hline
+\textbf{Sprint 3 Retrospective Summary} & Re-estimar las historias retiradas, integrar cada tarea en \texttt{develop} al estar revisada, incorporar pruebas en el pipeline, reemplazar el servicio simulado de pacientes, registrar horas en Jira y enviar el correo al familiar asociado. \\
+\hline
+\textbf{Sprint 4 Goal} & \textbf{Our focus is on} que cada profesional de salud y familiar cuidador acceda de forma segura a los pacientes que le corresponden. \newline\newline \textbf{We believe it delivers} registro, seguimiento y avisos de alertas confiables. \newline\newline \textbf{This will be confirmed when} un usuario registrado inicia sesión, ve solo sus pacientes, registra una medición que genera una alerta y los familiares y el proveedor reciben el aviso. \\
+\hline
+\textbf{Sprint 4 Velocity} & 32 tareas y 97 horas estimadas, todas finalizadas al cierre del sprint \\
+\hline
+\textbf{Sum of Story Points} & 11 Story Points trasladados del Sprint 3 (US-25, US-20, US-12 y TS-06), más los elementos nuevos del sprint, que se planificaron por tareas estimadas en horas \\
+\end{longtable}
+\endgroup
+
+Table: Sprint Planning 4
+
+Cada tarea se estimó en horas con un máximo de 8 horas, y ninguna superó ese límite. Las reuniones de seguimiento se realizaron en Microsoft Teams y fueron organizadas por Harold Benigno. Los elementos TS-04 y los identificados como «Nueva» en el Sprint Backlog 4 se incorporaron al alcance durante la planificación.
+
+\begingroup
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.04\textwidth}|p{0.25\textwidth}|p{0.22\textwidth}|p{0.40\textwidth}|}
+\hline
+\textbf{\#} & \textbf{Reunión} & \textbf{Fecha y hora} & \textbf{Objetivo} \\
+\hline
+\endfirsthead
+\hline
+\textbf{\#} & \textbf{Reunión} & \textbf{Fecha y hora} & \textbf{Objetivo} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+1 & Sprint Planning 4 & 2026-11-25, 21:00--21:45 & Definir el Sprint Goal, el alcance, los responsables y las horas de cada tarea. \\
+\hline
+2 & Revisión de la estructura base & 2026-11-26, 21:15--21:35 & Revisar la alineación por bounded context y el inicio de sesión. \\
+\hline
+3 & Revisión de mitad de sprint & 2026-11-27, 21:00--21:20 & Revisar la integración de seguridad, pacientes y Web Application. \\
+\hline
+4 & Sprint Review y Sprint Retrospective 4 & 2026-11-29, 21:00--22:00 & Demostrar el release y verificar el Sprint Goal. \\
+\end{longtable}
+\endgroup
+
+Table: Reuniones del Sprint 4
+
+La agenda de cada reunión se presenta a continuación.
+
+\begingroup
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.30\textwidth}|p{0.14\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Reunión} & \textbf{Hora} & \textbf{Tema} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Reunión} & \textbf{Hora} & \textbf{Tema} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Sprint Planning 4 (2026-11-25) & 21:00--21:10 & Resumen del Sprint Review y de la Sprint Retrospective del Sprint 3. \\
+\hline
+ & 21:10--21:20 & Sprint Goal 4 y alcance. \\
+\hline
+ & 21:20--21:40 & Responsables, Leadership-and-Collaboration Matrix (LACX) y estimación en horas. \\
+\hline
+ & 21:40--21:45 & Dudas y cierre. \\
+\hline
+Revisión de la estructura base (2026-11-26) & 21:15--21:25 & Convenciones de carpetas y recursos por bounded context. \\
+\hline
+ & 21:25--21:35 & Dependencias de IAM y bloqueos. \\
+\hline
+Revisión de mitad de sprint (2026-11-27) & 21:00--21:10 & Tablero y Pull Requests integrados. \\
+\hline
+ & 21:10--21:20 & Pendientes de la Web Application y alcance por usuario. \\
+\hline
+Sprint Review y Sprint Retrospective 4 (2026-11-29) & 21:00--21:40 & Demostración por integrante. \\
+\hline
+ & 21:40--22:00 & Sprint Goal, retrospectiva y acuerdos. \\
+\end{longtable}
+\endgroup
+
+Table: Agenda de las reuniones del Sprint 4
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
+Los aspectos del Sprint 4 se organizaron según los bloques funcionales de la seguridad, los pacientes, las mediciones y las notificaciones: **A1.** Seguridad e identidad, **A2.** Pacientes y proveedores, **A3.** Mediciones y reglas, **A4.** Alertas y documentación, y **A5.** Notificaciones. La letra L identifica al líder del aspecto y la letra C a los colaboradores.
 
+\begingroup
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.28\textwidth}|p{0.17\textwidth}|c|c|c|c|c|}
+\hline
+\textbf{Team Member} & \textbf{GitHub Username} & \textbf{A1} & \textbf{A2} & \textbf{A3} & \textbf{A4} & \textbf{A5} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Team Member} & \textbf{GitHub Username} & \textbf{A1} & \textbf{A2} & \textbf{A3} & \textbf{A4} & \textbf{A5} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Benigno Montero, Harold Fauskorp & harold-11 & L & C & C & --- & C \\
+\hline
+Tello Quispe, Luis German & luistello1739-web & C & L & --- & --- & --- \\
+\hline
+Salon Puerta, Merly & MerlySalon & C & C & L & C & --- \\
+\hline
+Said Conde, Yazid & BL4Z3K4D & --- & --- & C & L & --- \\
+\hline
+Osorio Ramírez, Eduardo Jesús & Iron819 & C & C & --- & --- & L \\
+\hline
+Rodriguez Gonzales, Leonel German & leokiss15 & --- & --- & --- & --- & --- \\
+\end{longtable}
+\endgroup
+
+Table: Leadership-and-Collaboration Matrix (LACX) del Sprint 4
+
+Las colaboraciones responden a dependencias entre tareas del Sprint Backlog 4. En A1, el registro del médico de Eduardo (T-39) usa el catálogo de clínicas y la validación de licencias de Luis (T-38), y el registro del familiar cuidador de Merly (T-40) se apoya en la seguridad y el inicio de sesión de Harold. En A2, la vista de estado de pacientes del médico (T-43) consume el alcance por usuario de Harold (T-42). En A3, las mediciones que Merly registra generan alertas con la lógica de Yazid (T-44), y en A5 los envíos de Harold (T-49, T-50) usan los reintentos y el registro de intentos de Eduardo (T-48).
 
 #### 5.2.4.3. Sprint Backlog 4
 
+El Sprint Backlog 4 reúne las historias trasladadas del Sprint 3 (US-25, US-20, US-12 y TS-06) y los elementos nuevos del sprint, descompuestos en tareas con responsable y estimación en horas. La planificación y el control de estados se realizan en Jira, en el proyecto VTL, con el flujo To-do, In Process, To Review y Done.
 
+**URL pública del Sprint Backlog en Jira:** \nolinkurl{https://codebrokers.atlassian.net/jira/software/projects/VTL/boards/1}
+
+\begingroup
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+
+\begin{longtable}{|p{0.07\textwidth}|p{0.14\textwidth}|p{0.08\textwidth}|p{0.15\textwidth}|p{0.20\textwidth}|p{0.04\textwidth}|p{0.12\textwidth}|p{0.07\textwidth}|}
+\hline
+\textbf{Story Id} & \textbf{Story Title} & \textbf{Task Id} & \textbf{Task Title} & \textbf{Task Description} & \textbf{Est. (h)} & \textbf{Assigned To} & \textbf{Status} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Story Id} & \textbf{Story Title} & \textbf{Task Id} & \textbf{Task Title} & \textbf{Task Description} & \textbf{Est. (h)} & \textbf{Assigned To} & \textbf{Status} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Técnico & Alineación de la arquitectura por bounded context & T-31 & Reestructurar Shared, Migrations y Resources & Estructura común y mensajes localizados por bounded context. & 4 & Benigno Montero, Harold & Done \\
+\hline
+Técnico & Alineación de la arquitectura por bounded context & T-32 & Reestructurar Elder Care & Carpetas según convenciones DDD. & 1 & Tello Quispe, Luis & Done \\
+\hline
+Técnico & Alineación de la arquitectura por bounded context & T-33 & Reestructurar Notification & Alinear el contexto con la estructura base. & 1 & Osorio Ramírez, Eduardo & Done \\
+\hline
+Técnico & Alineación de la arquitectura por bounded context & T-34 & Reestructurar Alerting & Alinear el contexto con la estructura base. & 2 & Said Conde, Yazid & Done \\
+\hline
+Técnico & Alineación de la arquitectura por bounded context & T-35 & Reestructurar Preventive Monitoring & Alinear el contexto con la estructura base. & 2 & Salon Puerta, Merly & Done \\
+\hline
+US-25 & Inicio y cierre de sesión con navegación por rol & T-5 (VTL-77) & Emisión y validación de JWT con autorización por rol & Tokens, revocación, middleware y autorización por rol. & 5 & Benigno Montero, Harold & Done \\
+\hline
+US-25 & Inicio y cierre de sesión con navegación por rol & T-6 (VTL-78) & Endpoints de inicio y cierre de sesión & Sign-in, sign-out y protección de endpoints. & 2 & Benigno Montero, Harold & Done \\
+\hline
+US-25 & Inicio y cierre de sesión con navegación por rol & T-7 (VTL-79) & Inicio y cierre de sesión en la Web Application & Cliente HTTP con token, store, vista y guards por rol. & 5 & Benigno Montero, Harold & Done \\
+\hline
+TS-04 & Seguridad y registro de usuarios & T-36 & Registro de proveedores y familiares & Sign-up y creación del perfil de proveedor. & 4 & Benigno Montero, Harold & Done \\
+\hline
+TS-04 & Seguridad y registro de usuarios & T-37 & Limitar intentos de inicio de sesión & Límite de intentos por cliente. & 1 & Benigno Montero, Harold & Done \\
+\hline
+TS-04 & Seguridad y registro de usuarios & T-38 & Catálogo de clínicas y validación de licencia & Clínicas, proveedores y registro simulado de licencias. & 5 & Tello Quispe, Luis & Done \\
+\hline
+TS-04 & Seguridad y registro de usuarios & T-39 & Vista de registro del médico & Registro con validación de licencia y retorno al inicio de sesión. & 3 & Osorio Ramírez, Eduardo & Done \\
+\hline
+TS-04 & Seguridad y registro de usuarios & T-40 & Registro transaccional del familiar cuidador & Fachadas, vínculo con el paciente y migración. & 5 & Salon Puerta, Merly & Done \\
+\hline
+TS-04 & Seguridad y registro de usuarios & T-41 & Vista de registro del familiar cuidador & Formulario, rutas y traducciones. & 4 & Salon Puerta, Merly & Done \\
+\hline
+US-20 & Validación de datos básicos del paciente & T-28 (VTL-100) & Creación y actualización validada del perfil & Endpoints de adultos mayores y migración. & 5 & Tello Quispe, Luis & Done \\
+\hline
+US-20 & Validación de datos básicos del paciente & T-29 (VTL-101) & Integrar pacientes en la Web Application & Pacientes desde la API, sin identificadores fijos. & 2 & Tello Quispe, Luis & Done \\
+\hline
+US-20 & Validación de datos básicos del paciente & T-42 & Limitar pacientes al usuario autenticado & Alcance por usuario en API y Web Application. & 4 & Benigno Montero, Harold & Done \\
+\hline
+US-20 & Validación de datos básicos del paciente & T-43 & Vista de estado de pacientes del médico & Vista, menú, rutas y traducciones. & 3 & Osorio Ramírez, Eduardo & Done \\
+\hline
+Nueva & Automatización de alertas y mediciones & T-44 & Alertas automáticas y severidad en el servidor & Generación al guardar un registro e historial por lote. & 5 & Said Conde, Yazid & Done \\
+\hline
+Nueva & Automatización de alertas y mediciones & T-45 & Últimas mediciones y nuevos tipos de registro & Saturación de oxígeno y presión diastólica. & 2 & Salon Puerta, Merly & Done \\
+\hline
+Nueva & Automatización de alertas y mediciones & T-46 & Formulario de mediciones y vista de reglas & Registro de mediciones en la Web Application. & 4 & Salon Puerta, Merly & Done \\
+\hline
+Nueva & Automatización de alertas y mediciones & T-47 & Eliminar y agrupar reglas de monitoreo & Validación de rangos de severidad en API y vista. & 4 & Benigno Montero, Harold & Done \\
+\hline
+US-12 & Observación breve al atender una alerta & T-30 (VTL-102) & Observación al atender una alerta & Captura autenticada y usuario que registra la acción. & 3 & Said Conde, Yazid & Done \\
+\hline
+Nueva & Notificaciones a familiares y proveedores & T-48 & Reintentos y registro de envíos & Reintento del correo y registro de cada intento. & 2 & Osorio Ramírez, Eduardo & Done \\
+\hline
+Nueva & Notificaciones a familiares y proveedores & T-49 & Envío de correo con Gmail SMTP & Adaptador SMTP. & 2 & Benigno Montero, Harold & Done \\
+\hline
+Nueva & Notificaciones a familiares y proveedores & T-50 & Notificar a familiares y proveedor asignado & Correo a familiares y aviso dentro de la aplicación. & 4 & Benigno Montero, Harold & Done \\
+\hline
+Nueva & Notificaciones a familiares y proveedores & T-51 & Vista y contador de notificaciones & Lista, canal interno y contador. & 3 & Osorio Ramírez, Eduardo / Benigno Montero, Harold & Done \\
+\hline
+TS-06 & Documentación y verificación de contratos de servicios & T-25 (VTL-97) & Documentar OpenAPI con ejemplos y esquema Bearer & Publicación OpenAPI y Scalar. & 3 & Said Conde, Yazid & Done \\
+\hline
+TS-06 & Documentación y verificación de contratos de servicios & T-26 (VTL-98) & Verificar contratos desplegados & Verificación de la especificación en la API desplegada. & 2 & Equipo & Done \\
+\hline
+Nueva & Calidad, datos de demostración y release & T-52 & Pruebas unitarias en el pipeline & Proyecto de pruebas y ejecución en CI. & 3 & Said Conde, Yazid & Done \\
+\hline
+Nueva & Calidad, datos de demostración y release & T-53 & Datos de demostración de licencias & Ampliar el registro simulado a 20. & 1 & Benigno Montero, Harold & Done \\
+\hline
+Nueva & Calidad, datos de demostración y release & T-54 & Release TB2 & Integración de develop en main en ambos repositorios. & 1 & Osorio Ramírez, Eduardo & Done \\
+\end{longtable}
+\endgroup
+
+Table: Sprint Backlog 4
+
+El Sprint Backlog 4 suma **32 tareas** y **97 horas** estimadas, todas en estado Done. La mayor parte se integró en `main` el 29 de noviembre con los Pull Requests de release; la documentación OpenAPI (T-25) se integró en `develop` el 26 de noviembre, y su publicación en la API desplegada se verificó el 30 de noviembre (T-26).
+
+\begingroup
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.65\textwidth}|p{0.20\textwidth}|}
+\hline
+\textbf{Integrante} & \textbf{Horas} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Integrante} & \textbf{Horas} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Benigno Montero, Harold & 36 \\
+\hline
+Salon Puerta, Merly & 17 \\
+\hline
+Said Conde, Yazid & 16 \\
+\hline
+Tello Quispe, Luis & 13 \\
+\hline
+Osorio Ramírez, Eduardo & 10 \\
+\hline
+Osorio Ramírez, Eduardo / Benigno Montero, Harold & 3 \\
+\hline
+Equipo (T-26) & 2 \\
+\hline
+\textbf{Total} & \textbf{97} \\
+\end{longtable}
+\endgroup
+
+Table: Horas estimadas por integrante
+
+Al cierre del sprint, Jira registra las 10 historias y tareas del Sprint Backlog 4 como Finalizadas (41 puntos de historia), con el trabajo restante en cero. La subtarea T-S4-15, descartada, se cerró con esa marca en su título.
+
+\begin{center}
+\includegraphics[width=0.95\linewidth]{assets/524-sprint4-burndown.jpg}
+\end{center}
+
+*Figura. Gráfica de trabajo pendiente del Sprint 4 en puntos de historia (Jira, 26 al 30 de noviembre de 2026).*
+
+\begin{center}
+\includegraphics[width=0.95\linewidth]{assets/524-sprint4-completed-work.jpg}
+\end{center}
+
+*Figura. Actividades completadas del Sprint 4 en Jira, con persona asignada y puntos de historia.*
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
+Durante el Sprint 4 se completaron los RESTful Web Services en el repositorio `upc-pre-202620-1asi0730-16712-CodeBrokers-web-services` y la Frontend Web Application en `upc-pre-202620-1asi0730-16712-CodeBrokers-frontend-application`. Los principales avances fueron los siguientes:
 
+- **Estructura por bounded context (T-31 a T-35).** Shared, Migrations y Resources se alinearon con la estructura de referencia del curso; los mensajes localizados (`en-US` y `es`) se separaron por bounded context y cada contexto (Elder Care, Notification, Alerting y Preventive Monitoring) ajustó sus carpetas a las convenciones DDD.
+- **Seguridad e identidad (US-25, TS-04).** Registro de proveedores de salud y familiares cuidadores, inicio de sesión con JWT, validación y revocación de tokens, cierre de sesión que revoca el token, middleware y atributo de autorización por rol sobre los endpoints, límite de intentos de inicio de sesión por cliente y creación del perfil del proveedor al registrarse.
+- **Pacientes y proveedores (US-20, TS-04).** Catálogo de clínicas y proveedores, validación de licencias con un registro simulado de 20 licencias, endpoints de adultos mayores con validación del perfil, alcance de la lista de pacientes al usuario autenticado y registro transaccional del familiar cuidador con su vínculo al paciente.
+- **Mediciones y reglas (Preventive Monitoring).** Últimas mediciones por tipo de registro, nuevos tipos (saturación de oxígeno y presión diastólica) con límites por defecto, criterio determinista cuando dos reglas tienen la misma severidad, generación automática de alertas al guardar un registro, eliminación de reglas y validación de los rangos de severidad.
+- **Alertas (US-12).** Fachada de Alerting para evaluar las primeras mediciones, historial de estados por lote, rechazo de una severidad impuesta por el cliente y registro del usuario autenticado en las observaciones y en los cambios de estado.
+- **Notificaciones.** Reintentos del correo con registro de cada intento, envío mediante un adaptador SMTP de Gmail en lugar de Resend (que sin dominio propio solo entregaba al correo de la cuenta, restricción registrada en el Sprint 3), aviso a los familiares cuidadores vinculados al adulto mayor y aviso dentro de la aplicación al proveedor asignado, con su vista y contador en la Web Application.
+- **Calidad.** Proyecto de pruebas unitarias del backend (autorización, tokens JWT y evaluación de riesgo de las reglas de monitoreo) ejecutado por el workflow de integración continua en cada Pull Request.
+- **Web Application.** Cliente HTTP compartido que envía el token, store de sesión, vistas de inicio de sesión y de registro de médicos y familiares, rutas protegidas por rol, pacientes cargados desde la API sin identificadores fijos, vista de estado de pacientes del médico, formulario de mediciones, vista de reglas agrupadas por medición, captura de observaciones con el usuario autenticado y vista de notificaciones con contador.
+
+La Landing Page no requirió cambios en este sprint: sus llamadas a la acción siguen dirigiendo a la Web Application desplegada.
+
+Cada integrante trabajó en una rama `feature/` o `refactor/` y la integró en `develop` mediante Pull Requests revisados por otro integrante. En Web Services se integraron 18 Pull Requests (\#24 al \#41) con 40 commits, y el incremento se consolidó en `main` con el Pull Request \#42; en la Frontend Web Application se integraron 9 Pull Requests (\#19 al \#27) con 26 commits, y el incremento se consolidó en `main` con el Pull Request \#28. Las tablas siguientes recogen los commits de cada aporte.
+
+**Repositorio de Web Services:** \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-web-services}{upc-pre-202620-1asi0730-16712-CodeBrokers-web-services}
+
+\begingroup
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+
+\begin{longtable}{|p{0.13\textwidth}|p{0.25\textwidth}|p{0.08\textwidth}|p{0.39\textwidth}|p{0.09\textwidth}|}
+\hline
+\textbf{Repository} & \textbf{Branch} & \textbf{Commit Id} & \textbf{Commit Message} & \textbf{Committed on} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Repository} & \textbf{Branch} & \textbf{Commit Id} & \textbf{Commit Message} & \textbf{Committed on} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Web Services & \texttt{refactor/\allowbreak{}base-estructura-shared} & \texttt{34ee4fd} & refactor(shared): align Shared, Migrations and Resources with the learning-center structure & 26/11/2026 \\
+\hline
+Web Services & \texttt{refactor/\allowbreak{}eldercare-estructura} & \texttt{5332a32} & refactor(elder-care): align folder structure with DDD conventions & 26/11/2026 \\
+\hline
+Web Services & \texttt{refactor/\allowbreak{}notification-estructura} & \texttt{2cd51d2} & refactor(notification): align Notification with the learning-center structure & 26/11/2026 \\
+\hline
+Web Services & \texttt{refactor/\allowbreak{}alerting-estructura} & \texttt{87fe7c5} & refactor(alerting): align Alerting with the learning-center structure & 26/11/2026 \\
+\hline
+Web Services & \texttt{refactor/\allowbreak{}preventivemonitoring-estructura} & \texttt{d098f3b} & refactor(preventivemonitoring): align PreventiveMonitoring with the learning-center structure & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}iam-sign-up} & \texttt{2617ba9} & feat(iam): add sign-up for care providers and family caregivers & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}iam-sign-up} & \texttt{046802a} & feat(iam): add sign-in with JWT & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}iam-sign-up} & \texttt{3a8ed70} & feat(iam): create the care provider profile on sign-up & 26/11/2026 \\
+\hline
+Web Services & \texttt{refactor/\allowbreak{}resources-per-context} & \texttt{68759ac} & refactor(resources): split localized messages per bounded context & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}alert-automation} & \texttt{83fdd31} & feat(preventive-monitoring): keep the lowest rule id when severities are equal & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}alert-automation} & \texttt{4fc2103} & feat(alerting): reject a client-imposed severity when creating an alert & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}alert-automation} & \texttt{1145d4a} & feat(preventive-monitoring): raise alerts automatically when a health record is saved & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}alert-automation} & \texttt{f840ed1} & feat(alerting): add batch status history endpoint & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}alert-automation} & \texttt{e2a33d5} & docs(api): publish OpenAPI and Scalar with examples and Bearer scheme & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}alert-automation} & \texttt{72dee01} & test: add backend test project and run it in CI & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}notification-retries} & \texttt{2cc6111} & feat(notification): retry the email delivery and record every attempt & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}preventive-latest-records} & \texttt{79e843b} & feat(preventive-monitoring): add latest health records per type endpoint & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}caregiver-registration} & \texttt{e6a7bcd} & feat(preventive-monitoring): add oxygen saturation and diastolic record types with default limits & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}caregiver-registration} & \texttt{63a8c2a} & feat(eldercare): add patient registration facade and family caregiver link & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}caregiver-registration} & \texttt{f6f35f9} & feat(alerting): add alerting facade to evaluate the first measurements & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}caregiver-registration} & \texttt{16b9d01} & feat(iam): add transactional family caregiver registration & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}caregiver-registration} & \texttt{c87d6f1} & chore(iam): register services, messages and add Sprint4 migration & 26/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}eldercare-clinics-providers} & \texttt{858a954} & feat(eldercare): add clinics catalog and care provider listing & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}eldercare-clinics-providers} & \texttt{9314e55} & feat(eldercare): add simulated license validation and care provider profile on sign-up & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}eldercare-clinics-providers} & \texttt{525a571} & feat(eldercare): add older adult endpoints with profile validation & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}eldercare-clinics-providers} & \texttt{91aa982} & chore(eldercare): register services, messages and add Sprint4 migration & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}iam-authorization} & \texttt{b616237} & feat(iam): validate and revoke access tokens & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}iam-authorization} & \texttt{8497bf0} & feat(iam): add request authorization middleware and role-based authorize attribute & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}iam-authorization} & \texttt{26c7c4d} & feat(iam): add sign-out endpoint that revokes the token & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}iam-authorization} & \texttt{4ecf939} & feat: protect endpoints with role-based authorization & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}iam-authorization} & \texttt{fa13969} & feat(iam): limit sign-in attempts per client & 27/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}scope-older-adults-by-user} & \texttt{635ec1d} & feat(eldercare): find older adults linked to a user & 28/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}scope-older-adults-by-user} & \texttt{ad77ebf} & feat(eldercare): scope the older adult list to the signed-in user & 28/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}scope-older-adults-by-user} & \texttt{4b6f598} & feat(eldercare): hide older adults outside the user scope & 28/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}gmail-smtp-sender} & \texttt{1998257} & feat(notification): send emails through Gmail SMTP & 28/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}demo-seed-data} & \texttt{fa8310f} & feat(eldercare): expand the simulated license registry to 20 & 28/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}notify-linked-caregivers} & \texttt{2150929} & feat(eldercare): find the family caregivers linked to an older adult & 28/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}notify-linked-caregivers} & \texttt{97aa8c8} & feat(notification): notify the linked family caregivers of an alert & 28/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}notify-linked-caregivers} & \texttt{531a256} & feat(notification): notify the assigned care provider inside the app & 28/11/2026 \\
+\hline
+Web Services & \texttt{feature/\allowbreak{}manage-monitoring-rules} & \texttt{ca25fa7} & feat(preventive-monitoring): allow removing rules and validate severity ranges & 29/11/2026 \\
+\end{longtable}
+\endgroup
+
+Table: Commits de Web Services del Sprint 4
+
+**Repositorio de la Frontend Web Application:** \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-frontend-application}{upc-pre-202620-1asi0730-16712-CodeBrokers-frontend-application}
+
+\begingroup
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+
+\begin{longtable}{|p{0.13\textwidth}|p{0.25\textwidth}|p{0.08\textwidth}|p{0.39\textwidth}|p{0.09\textwidth}|}
+\hline
+\textbf{Repository} & \textbf{Branch} & \textbf{Commit Id} & \textbf{Commit Message} & \textbf{Committed on} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Repository} & \textbf{Branch} & \textbf{Commit Id} & \textbf{Commit Message} & \textbf{Committed on} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Frontend & \texttt{feature/\allowbreak{}front-patients-api} & \texttt{d13e248} & feat(elder-care): load patients from the backend and remove fixed ids & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}iam-session} & \texttt{e9d3e70} & feat(shared): add shared http client that sends the access token & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}iam-session} & \texttt{2422063} & feat(iam): add session store with sign-in and sign-out & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}iam-session} & \texttt{eb8b6c0} & feat(iam): add sign-in view & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}iam-session} & \texttt{01455d1} & feat(iam): add sign-out and handle expired sessions & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}iam-session} & \texttt{162c930} & feat(iam): protect routes by role & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}iam-session} & \texttt{f455158} & feat(iam): start the app at the sign-in view & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}iam-session} & \texttt{72e53e9} & feat(iam): redesign sign-in view & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}iam-session} & \texttt{5b20271} & refactor(shared): remove role picker page & 27/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-measurements-registration} & \texttt{4d57b9c} & feat(preventive-monitoring): map oxygen saturation and diastolic pressure record types & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-measurements-registration} & \texttt{f599eda} & feat(preventive-monitoring): add measurement registration form & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-measurements-registration} & \texttt{9e6f63c} & feat(preventive-monitoring): add monitoring rules view & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-measurements-registration} & \texttt{aab8189} & feat(elder-care): add family caregiver registration view & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-measurements-registration} & \texttt{c97fafc} & feat(elder-care): add registration and measurement routes, links and translations & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-provider-status-notifications} & \texttt{fd48d7f} & feat(iam): add the doctor registration view with license validation & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-provider-status-notifications} & \texttt{53de95f} & feat(elder-care): add the patients status view for the doctor & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-provider-status-notifications} & \texttt{65169f4} & feat(notification): add the notifications view & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-provider-status-notifications} & \texttt{a339762} & feat(app): add the new views to the router, menu, sign-in page and translations & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}rely-on-backend-patient-scope} & \texttt{10cb6b9} & refactor(shared): rely on the backend patient scope & 28/11/2026 \\
+\hline
+Frontend & \texttt{fix/\allowbreak{}care-provider-registration-back-link} & \texttt{798ada2} & fix(iam): add a way back to sign-in from the doctor registration & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-alert-observation} & \texttt{5432ec1} & feat(alerting): capture observations using the authenticated HTTP client & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-alert-observation} & \texttt{ca4f090} & feat(alerting): load alert status histories in one request & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}front-alert-observation} & \texttt{ab8c2b1} & fix(alerting): record the signed-in user in observations and status changes & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}in-app-notification-channel} & \texttt{3273007} & feat(notification): show the in-app channel in the notifications list & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}in-app-notification-channel} & \texttt{12ea2e8} & feat(notification): show a counter of new notifications in the sidebar & 28/11/2026 \\
+\hline
+Frontend & \texttt{feature/\allowbreak{}manage-monitoring-rules} & \texttt{9335ec7} & feat(preventive-monitoring): remove rules and show them grouped by measurement & 29/11/2026 \\
+\end{longtable}
+\endgroup
+
+Table: Commits de la Frontend Web Application del Sprint 4
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
+Al cierre del Sprint 4, la Web Application desplegada en Vercel y los Web Services desplegados en Azure cubren el flujo completo del Sprint Goal con datos persistidos en PostgreSQL. El recorrido verificado en el Sprint Review fue el siguiente:
 
+1. Un profesional de la salud se registra con su número de licencia, que la API valida contra el registro simulado y rechaza si no existe o ya está en uso, y vuelve a la vista de inicio de sesión. Un familiar cuidador se registra junto con los datos y las primeras mediciones de su adulto mayor, y queda vinculado a él.
+2. El usuario inicia sesión y la Web Application lo lleva a la vista que corresponde a su rol. Las rutas están protegidas por rol y la sesión vencida o cerrada se maneja con un cierre de sesión que revoca el token.
+3. El usuario ve solo los pacientes que le corresponden: el profesional, los asignados a él; el familiar, su adulto mayor vinculado. El alcance lo aplica la API y la Web Application ya no usa identificadores fijos.
+4. Desde el formulario de mediciones se registra una medición. Si el valor sale del rango de la regla de monitoreo activa, la API crea automáticamente una alerta con la severidad de la regla incumplida. Las reglas se agrupan por tipo de medición y pueden eliminarse; la API valida que los rangos de severidad queden anidados.
+5. Los familiares cuidadores vinculados reciben el correo de aviso y el proveedor asignado recibe un aviso dentro de la aplicación, visible en la vista de notificaciones con su contador de nuevos avisos.
+6. El profesional atiende la alerta (en revisión y atendida) y registra una observación breve; el cambio de estado y la observación quedan asociados al usuario autenticado.
+
+Evidencia de ejecución del flujo (datos de prueba):
+
+\begin{center}
+\includegraphics[width=0.85\linewidth]{assets/524-sprint4-app-notificaciones.jpg}
+\end{center}
+
+*Figura. Notificación de alerta en la aplicación, vista del profesional (estado Entregada).*
+
+\begin{center}
+\includegraphics[width=0.85\linewidth]{assets/524-sprint4-app-correo-alerta.jpg}
+\end{center}
+
+*Figura. Correo de aviso de alerta recibido por el familiar cuidador.*
+
+\begin{center}
+\includegraphics[width=0.85\linewidth]{assets/524-sprint4-app-familiar-resumen.jpg}
+\end{center}
+
+*Figura. Vista del familiar «Juntos en su cuidado» con las últimas mediciones registradas.*
+
+**URL de la Web Application:** \href{https://vitalink-opal.vercel.app}{https://vitalink-opal.vercel.app}
+
+**Video de navegación del Sprint 4 (Microsoft Stream):** \href{https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321086_upc_edu_pe/IQCwzbVJWDmsR6f_oRm_bC22Aaj3eNSA--LXYGlHhje5ys8?e=eHHvjx}{Ver video de navegación del Sprint 4}
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
+La especificación OpenAPI de los Web Services se genera con el soporte nativo de ASP.NET Core a partir de los controladores y sus atributos, e incluye ejemplos con datos sintéticos y el esquema de seguridad Bearer para autenticar las solicitudes con el token JWT (commit `e2a33d5`, T-25). La interfaz interactiva **Scalar** lee ese mismo documento y permite probar cada endpoint con datos de muestra. A diferencia del Sprint 3, en que la especificación solo estaba disponible en el entorno local, en este sprint se publica en todos los entornos: en la API desplegada en Azure, la ruta `/openapi/v1.json` responde con la especificación completa, de 31 operaciones agrupadas por controlador (T-26).
 
+\begingroup
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.27\textwidth}|p{0.64\textwidth}|}
+\hline
+\textbf{Elemento} & \textbf{Evidencia} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Elemento} & \textbf{Evidencia} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Repositorio & \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-web-services}{upc-pre-202620-1asi0730-16712-CodeBrokers-web-services} \\
+\hline
+Especificación OpenAPI (desplegada) & \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/openapi/v1.json} \\
+\hline
+Interfaz interactiva Scalar (desplegada) & \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/scalar} \\
+\hline
+Especificación OpenAPI y Scalar (local) & \nolinkurl{http://localhost:5270/openapi/v1.json} y \nolinkurl{http://localhost:5270/scalar} \\
+\hline
+URL base de la API desplegada & \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/api/v1} \\
+\hline
+Commits de documentación y pruebas & \texttt{e2a33d5} (OpenAPI y Scalar con ejemplos y esquema Bearer) y \texttt{72dee01} (proyecto de pruebas ejecutado en integración continua) \\
+\end{longtable}
+\endgroup
+
+Table: Documentación de los Web Services del Sprint 4
+
+La tabla siguiente resume los endpoints implementados o modificados en el sprint. Todas las rutas usan el prefijo `/api/v1`, reciben y devuelven JSON y responden 400 con ProblemDetails cuando un identificador o un campo del cuerpo no es válido. Los endpoints del Sprint 3 siguen vigentes.
+
+\begingroup
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+
+\begin{longtable}{|p{0.08\textwidth}|p{0.27\textwidth}|p{0.30\textwidth}|p{0.28\textwidth}|}
+\hline
+\textbf{Verbo} & \textbf{Sintaxis de llamada} & \textbf{Parámetros} & \textbf{Response} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Verbo} & \textbf{Sintaxis de llamada} & \textbf{Parámetros} & \textbf{Response} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+POST & \texttt{/authentication/\allowbreak{}sign-up} & Cuerpo: \texttt{email}, \texttt{password}, \texttt{role}, \texttt{firstName}, \texttt{lastName}, \texttt{specialty}, \texttt{licenseNumber}, \texttt{clinicId}. & 201 con \texttt{id}, \texttt{email}, \texttt{role} e \texttt{isVerified}. 400 si los datos o la licencia no son válidos; 409 si el correo ya existe o la licencia está en uso. \\
+\hline
+POST & \texttt{/authentication/\allowbreak{}sign-up/\allowbreak{}family-caregiver} & Cuerpo: \texttt{email}, \texttt{password}, \texttt{firstName}, \texttt{lastName}, \texttt{patient}, \texttt{careProviderId}, \texttt{measurements}, \texttt{authorizationAccepted}. & 201 con \texttt{user}, \texttt{olderAdultId}, \texttt{healthRecordIds} y \texttt{alertsCreated}; el registro es transaccional. 400 o 409 si no se cumple la validación. \\
+\hline
+POST & \texttt{/authentication/\allowbreak{}sign-in} & Cuerpo: \texttt{email}, \texttt{password}. & 200 con \texttt{id}, \texttt{email}, \texttt{role}, \texttt{token} y \texttt{expiresAt}. 401 si las credenciales no son válidas; 403 si el acceso no está permitido. \\
+\hline
+POST & \texttt{/authentication/\allowbreak{}sign-out} & Encabezado \texttt{Authorization: Bearer}. & 204 y el token queda revocado. 401 sin un token válido. \\
+\hline
+GET & \texttt{/clinics} & Ninguno. & 200 con la lista de clínicas (\texttt{id}, \texttt{name}, \texttt{district}). \\
+\hline
+GET & \texttt{/care-providers} & Consulta opcional: \texttt{clinicId}, \texttt{independent}. & 200 con los proveedores (\texttt{id}, \texttt{firstName}, \texttt{lastName}, \texttt{specialty}, \texttt{clinicId}, \texttt{clinicName}). \\
+\hline
+POST & \texttt{/licenses/\allowbreak{}validate} & Cuerpo: \texttt{licenseNumber}. & 200 con \texttt{licenseNumber}, \texttt{isValid} y \texttt{reason}. \\
+\hline
+GET & \texttt{/older-adults} & Consulta opcional: \texttt{search}, \texttt{isMonitoringActive}. & 200 con los pacientes del usuario autenticado. \\
+\hline
+POST & \texttt{/older-adults} & Cuerpo: \texttt{firstName}, \texttt{lastName}, \texttt{birthDate}, \texttt{street}, \texttt{district}, \texttt{city}, \texttt{emergencyContactName}, \texttt{emergencyContactPhone}, \texttt{isMonitoringActive}, \texttt{careProviderId}. & 201 con el paciente creado. 400, 404 o 409 según la validación. \\
+\hline
+GET & \texttt{/older-adults/\{id\}} & Ruta: \texttt{id}. & 200 con el paciente. 404 si no existe o está fuera del alcance del usuario. \\
+\hline
+PUT & \texttt{/older-adults/\{id\}} & Ruta: \texttt{id}. Cuerpo: los mismos campos que el alta. & 200 con el paciente actualizado. 400 o 404. \\
+\hline
+GET & \texttt{/older-adults/\{olderAdultId\}/\allowbreak{}health-records/\allowbreak{}latest} & Ruta: \texttt{olderAdultId}. & 200 con la última medición de cada tipo de registro. \\
+\hline
+POST & \texttt{/monitoring-rules} & Cuerpo: \texttt{olderAdultId}, \texttt{recordTypeCode}, \texttt{minThreshold}, \texttt{maxThreshold}, \texttt{severity}. & 201 con la regla. 400 si el rango no queda anidado entre severidades; 409 si ya existe una regla activa para el paciente, el tipo y la severidad. \\
+\hline
+DELETE & \texttt{/monitoring-rules/\{ruleId\}} & Ruta: \texttt{ruleId}. & 204 sin contenido. 404 si la regla no existe. \\
+\hline
+GET & \texttt{/monitoring-rules/\allowbreak{}older-adult/\{olderAdultId\}} & Ruta: \texttt{olderAdultId}. & 200 con las reglas (\texttt{recordTypeCode}, umbrales, \texttt{severity}, \texttt{isActive}). \\
+\hline
+GET & \texttt{/alerts/status-history} & Consulta: \texttt{alertIds}. & 200 con el historial de estados de varias alertas en una sola solicitud. \\
+\hline
+POST & \texttt{/alerts/\{alertId\}/\allowbreak{}observation} & Ruta: \texttt{alertId}. Cuerpo: \texttt{text}, \texttt{createdBy}. & 201 con la observación. 400, 404 o 409. \\
+\hline
+GET & \texttt{/alerts/\{alertId\}/\allowbreak{}observation} & Ruta: \texttt{alertId}. & 200 con \texttt{text}, \texttt{createdBy} y \texttt{createdAt}. 404 si no hay observación. \\
+\hline
+GET & \texttt{/notifications} & Consulta opcional: \texttt{recipientId}. & 200 con las notificaciones (\texttt{channel}, \texttt{status}, \texttt{attempts}, \texttt{sentAt}, \texttt{failureReason}). \\
+\end{longtable}
+\endgroup
+
+Table: Endpoints implementados o modificados en el Sprint 4
+
+**Prueba de la generación automática de alertas con datos de muestra desde Scalar.** La prueba se ejecutó en el entorno local de desarrollo el 27 de noviembre y recorre en tres pasos el flujo que va de la regla de monitoreo a la alerta, sin llamar a `POST /alerts`.
+
+*Paso 1.* \texttt{POST /api/v1/monitoring-rules} intenta crear otra regla de frecuencia cardiaca con severidad \texttt{HIGH} para un adulto mayor que ya tiene una activa. La API responde \texttt{409 Conflict}, con un mensaje localizado, y conserva la regla existente.
+
+\includegraphics[width=0.92\linewidth]{assets/524-sprint4-scalar-existing-rule.jpg}
+
+*Paso 2.* \texttt{POST /api/v1/older-adults/\{id\}/\allowbreak{}health-records} registra para el mismo adulto mayor una frecuencia cardiaca de 130 bpm. La API responde \texttt{201 Created} con el identificador del registro.
+
+\includegraphics[width=0.92\linewidth]{assets/524-sprint4-scalar-health-record.jpg}
+
+*Paso 3.* \texttt{GET /api/v1/alerts} del mismo paciente devuelve una alerta \texttt{PENDING} de severidad \texttt{HIGH}, creada en el mismo instante que el registro y asociada a su \texttt{healthRecordId}: la API la generó automáticamente al guardar la medición.
+
+\includegraphics[width=0.92\linewidth]{assets/524-sprint4-scalar-automatic-alert.jpg}
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
+En el Sprint 4 se reutilizó la infraestructura de despliegue del Sprint 3 (Azure App Service, Azure Database for PostgreSQL, Docker Hub, GitHub Actions y Vercel) y se agregó la ejecución de pruebas en el pipeline, las migraciones del sprint y la configuración del nuevo proveedor de correo.
 
+- **Integración continua (T-52).** El workflow `ci.yml` compila la solución y ejecuta las pruebas unitarias (`dotnet test`) en cada Pull Request hacia `develop`, de modo que un cambio que no compila o no pasa las pruebas no se integra.
+- **Despliegue continuo.** Al integrar en `develop`, el workflow `cd.yml` construye la imagen Docker, la publica en Docker Hub y Azure la descarga y reinicia el App Service, como en el Sprint 3.
+- **Migraciones.** Al iniciar, la API aplica las migraciones pendientes del sprint: `Sprint4_CaregiverRegistration_LinksAndRecordTypes` (vínculo familiar-paciente y nuevos tipos de registro), `Sprint4_ElderCare_Clinicas` (clínicas, proveedores y registro de licencias) y `AddInAppNotificationChannel` (canal de notificación dentro de la aplicación). El registro simulado de licencias se amplió a 20 en el sembrado de datos (T-53).
+- **Correo (T-49).** El envío usa un adaptador SMTP de Gmail. Sus credenciales se definen como variables de entorno del App Service y no se incluyen en el repositorio.
+- **Release TB2 (T-54).** El 29 de noviembre se integró `develop` en `main` en ambos repositorios: el Pull Request \#42 en Web Services y el \#28 en la Frontend Web Application. La Web Application se despliega en Vercel desde `main`, con `VITE_BACKEND_API_BASE_URL` apuntando a la API de Azure, y la Landing Page se mantiene publicada en GitHub Pages.
+
+\begingroup
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.27\textwidth}|p{0.64\textwidth}|}
+\hline
+\textbf{Producto} & \textbf{Evidencia de despliegue} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Producto} & \textbf{Evidencia de despliegue} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Web Application & \href{https://vitalink-opal.vercel.app}{https://vitalink-opal.vercel.app} (Vercel) \\
+\hline
+Web Services (API) & \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/api/v1} (Azure App Service, Canada Central) \\
+\hline
+Comprobación de la API y la base de datos & \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/api/v1/health} \\
+\hline
+Especificación OpenAPI y Scalar & \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/openapi/v1.json} y \nolinkurl{https://vitalink-api-dev-h4gdanfjc5ezbqep.canadacentral-01.azurewebsites.net/scalar} \\
+\hline
+Landing Page & \href{https://1asi0730-2620-16712-grupo2-codebrokers.github.io/upc-pre-202620-1asi0730-16712-CodeBrokers-Landing_Page/}{GitHub Pages} \\
+\hline
+Repositorios & \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-web-services}{Web Services}, \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-frontend-application}{Frontend Web Application} y \href{https://github.com/1ASI0730-2620-16712-grupo2-CodeBrokers/upc-pre-202620-1asi0730-16712-CodeBrokers-Landing_Page}{Landing Page} \\
+\end{longtable}
+\endgroup
+
+Table: Productos desplegados al cierre del Sprint 4
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
--->
+
+La implementación del Sprint 4 se organizó por bounded context, con el mismo flujo del Sprint 3: cada integrante trabajó en su rama y la integró en `develop` mediante Pull Requests revisados por otro integrante. El 26 de noviembre se alineó la estructura base de todos los contextos y en la revisión de mitad de sprint (27 de noviembre) se revisó la integración de seguridad, pacientes y Web Application. Siguiendo la retrospectiva del Sprint 3, las tareas se integraron en `develop` en cuanto estuvieron revisadas, en lugar de esperar al cierre de cada historia.
+
+En el repositorio de Web Services se registraron 40 commits entre el 10 y el 29 de noviembre de 2026, sin contar los commits de merge, y 26 commits en la Frontend Web Application.
+
+\begingroup
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.22\textwidth}|p{0.15\textwidth}|p{0.09\textwidth}|p{0.46\textwidth}|}
+\hline
+\textbf{Team Member} & \textbf{GitHub Username} & \textbf{Commits} & \textbf{Contribución principal en el Sprint 4} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Team Member} & \textbf{GitHub Username} & \textbf{Commits} & \textbf{Contribución principal en el Sprint 4} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Benigno Montero, Harold Fauskorp & harold-11 & WS: 19 \newline FE: 12 & Estructura base de Shared, Migrations y Resources; inicio y cierre de sesión con JWT, autorización por rol y límite de intentos (US-25); registro de proveedores y familiares; alcance de pacientes por usuario (T-42); reglas de monitoreo (T-47); envío por Gmail SMTP y avisos a familiares y proveedor (T-49, T-50); datos de demostración de licencias. \\
+\hline
+Said Conde, Yazid & BL4Z3K4D & WS: 7 \newline FE: 3 & Estructura de Alerting; alertas automáticas al guardar un registro, historial de estados por lote y severidad definida en el servidor (T-44); observación al atender una alerta (US-12); documentación OpenAPI con Scalar (T-25); pruebas unitarias y su ejecución en CI (T-52). \\
+\hline
+Salon Puerta, Merly & MerlySalon & WS: 7 \newline FE: 5 & Estructura de Preventive Monitoring; registro transaccional del familiar cuidador y su vista (T-40, T-41); últimas mediciones y nuevos tipos de registro (T-45); formulario de mediciones y vista de reglas (T-46). \\
+\hline
+Osorio Ramírez, Eduardo Jesús & Iron819 & WS: 2 \newline FE: 5 & Estructura de Notification; reintentos del correo y registro de intentos (T-48); vistas de registro del médico, estado de pacientes y notificaciones (T-39, T-43, T-51); integración de develop en main (T-54). \\
+\hline
+Tello Quispe, Luis German & luistello1739-web & WS: 5 \newline FE: 1 & Estructura de Elder Care; catálogo de clínicas y proveedores, validación simulada de licencias (T-38) y endpoints de pacientes con validación del perfil (T-28); pacientes desde la API en la Web Application (T-29). \\
+\hline
+Rodriguez Gonzales, Leonel German & leokiss15 & --- & Retirado del curso; sin tareas en el Sprint Backlog 4. La infraestructura de despliegue que mantiene el pipeline fue configurada en el Sprint 3. \\
+\end{longtable}
+\endgroup
+
+Table: Contribuciones por integrante durante el Sprint 4
+
+El número de commits refleja la forma de trabajo de cada integrante y no el esfuerzo. Los commits se cuentan por el nombre de autor registrado en Git.
+
+**Aplicación de GitFlow.** Cada rama se integró en `develop` con la revisión de otro integrante y la verificación del workflow de compilación y pruebas. El incremento estable pasó de `develop` a `main` el 29 de noviembre con el Pull Request \#42 en Web Services y el \#28 en la Frontend Web Application.
+
+**Sprint Review 4.** En el Sprint Review del 29 de noviembre se demostró el incremento integrado en la rama `main` de ambos repositorios y desplegado en Azure y Vercel:
+
+- **IAM.** Registro de proveedores y familiares cuidadores, inicio y cierre de sesión con JWT y autorización por rol (US-25, TS-04).
+- **Elder Care.** Catálogo de clínicas y proveedores, validación de licencias, pacientes con perfil validado y alcance por usuario (US-20).
+- **Preventive Monitoring.** Registro de mediciones, nuevos tipos de registro, reglas de monitoreo con rangos anidados por severidad y generación automática de alertas.
+- **Alerting.** Atención de alertas con observación y usuario autenticado (US-12) e historial de estados por lote.
+- **Notification.** Correo con reintentos a los familiares vinculados y aviso dentro de la aplicación al proveedor asignado.
+- **Web Application.** Inicio de sesión y registro por rol, pacientes desde la API, formulario de mediciones, reglas, alertas y notificaciones con contador.
+
+Se completaron las 32 tareas del sprint (97 horas estimadas). El Sprint Goal se **cumplió**: un usuario registrado inicia sesión, ve solo los pacientes que le corresponden, registra una medición que genera una alerta y los familiares y el proveedor reciben el aviso.
+
+**Sprint Retrospective 4.** El equipo analizó el sprint en tres partes:
+
+\begingroup
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{|p{0.22\textwidth}|p{0.69\textwidth}|}
+\hline
+\textbf{Aspecto} & \textbf{Resumen} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Aspecto} & \textbf{Resumen} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Aciertos & Las acciones de la retrospectiva del Sprint 3 se aplicaron: las tareas se integraron en \texttt{develop} al estar revisadas, las pruebas unitarias se ejecutan en el pipeline, el servicio simulado de pacientes se reemplazó por la API y el correo llega a los familiares vinculados. Alinear primero la estructura de todos los bounded contexts permitió que cada integrante construyera su módulo sobre las mismas convenciones. \\
+\hline
+Oportunidades de mejora & Las pruebas automatizadas cubren autorización, tokens y evaluación de riesgo, pero no los endpoints ni la Web Application. La mayor parte de las integraciones se concentró en los últimos días del sprint, con varias historias dependientes de la seguridad y de la estructura base. \\
+\hline
+Acciones a futuro & (1) Ampliar las pruebas a los endpoints y a la Web Application. (2) Autorizar el acceso a cada paciente en función de su vínculo con el usuario. (3) Verificar el envío de correos con un dominio propio. (4) Mantener el registro de estados y de horas en Jira al día durante el sprint. \\
+\end{longtable}
+\endgroup
+
+Table: Resumen de la Sprint Retrospective 4
